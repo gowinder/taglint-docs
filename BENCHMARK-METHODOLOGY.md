@@ -26,7 +26,7 @@ It is **not** a per-document figure. 1.14 s / 20 files is not "57 ms per file" i
 | Corpus | 20 fixture documents |
 | Pages | 201 |
 | Runs | 7 serial runs |
-| Median | **11.77 ms** |
+| Median | **11.77 ms for the 20-file set** (0.59 ms per file / 0.059 ms per page) |
 | Range | **9.82 ms – 17.48 ms** |
 
 Baseline B is the number the product stands behind for engine work on a page: it is a median of seven serial runs on fixed fixtures, with the min–max spread reported rather than hidden.
@@ -40,14 +40,14 @@ Fixtures are synthetic and deliberately small in text volume. That makes B a cle
 | Code | POC reference implementation | Shipped production engine |
 | Corpus | 20 real documents, 226 pages | 20 fixture documents, 201 pages |
 | Reported as | one wall-clock time for 20 files | median of 7 serial runs |
-| Question answered | "Is this viable at all?" | "What does the shipped engine do per file?" |
+| Question answered | "Is this viable at all?" | "What does the shipped engine do across a 20-fixture set?" |
 
 Concretely, these substitutions are **wrong** and this document does not make them:
 
 - ❌ "1.14 s" is not the shipped engine's time.
 - ❌ "11.77 ms" is not the time to process 20 real documents.
 - ❌ `1.14 s ÷ 20 = 57 ms per file` is not a per-file claim.
-- ❌ `11.77 ms × 500 files ≈ 5.9 s` is **not** a batch estimate. Different corpus, different page counts, different content, and Baselines A and B were not measured on a 500-file archive.
+- ❌ Extrapolating `11.77 ms` (20 synthetic fixtures) or `0.59 ms per file` to a 500-file real archive is **not** a valid batch estimate. Different corpus, different page counts, different content, and Baselines A and B were not measured on a 500-file archive.
 - ❌ Neither number is a preview of network transfer time, because nothing is transferred.
 
 There is no combined "TagLint processes N files per second" claim in this repository, and none should be inferred.
