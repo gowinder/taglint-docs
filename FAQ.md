@@ -66,11 +66,11 @@ No. It is a triage and repair front end; PAC and veraPDF remain the final check.
 
 You can file the audit ledger as evidence of *what was checked and by whom* — that is what the CSV and printable HTML records are for, including reviewer sign-off. It is not a certification, not a conformance claim and not legal advice.
 
-## 9. What is 19/87 and why not a percentage of "all" checks?
+## 9. What is 18/87 and why not a percentage of "all" checks?
 
-`19/87 = 21.8%` is the number of machine-testable Matterhorn Protocol 1.1 failure conditions the engine decides, over the 87 that are machine-testable in the protocol. The protocol has 136 failure conditions in total across 31 checkpoints; 47 need human judgement and 2 have no defined test procedure.
+`18/87 = 20.7%` is the number of machine-testable Matterhorn Protocol 1.1 failure conditions the engine decides, over the 87 that are machine-testable in the protocol. The protocol has 136 failure conditions in total across 31 checkpoints; 47 need human judgement and 2 have no defined test procedure.
 
-Two further checks are reported as `advisory` and are deliberately **excluded** from the 19/87 numerator. The published figure is always `19/87`. Detail: [MATTERHORN-COVERAGE.md](MATTERHORN-COVERAGE.md).
+Three further checks are reported as `advisory` and are deliberately **excluded** from the 18/87 numerator. The published figure is always `18/87`. Detail: [MATTERHORN-COVERAGE.md](MATTERHORN-COVERAGE.md).
 
 ## 10. What does the 47-item manual list give me if it is not automated?
 

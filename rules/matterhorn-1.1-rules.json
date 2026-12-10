@@ -1,0 +1,190 @@
+{
+  "engineVersion": "v1.1.3",
+  "schemaVersion": "1.0.0",
+  "updatedAt": "2026-12-10",
+  "protocol": "Matterhorn Protocol 1.1",
+  "sourceOfTruth": "src/engine/layer2-checks/registry.ts",
+  "coverage": {
+    "machineImplemented": 18,
+    "machineTotal": 87,
+    "advisoryImplemented": 3,
+    "manualTotal": 47
+  },
+  "fixModes": [
+    "deterministic",
+    "workbench",
+    "report",
+    "manual",
+    "skip"
+  ],
+  "rules": [
+    {
+      "id": "STRUCT-ROOT",
+      "checkpoint": "01 Real content tagged (structural precheck)",
+      "advisory": true,
+      "severity": "advisory",
+      "fixMode": "report",
+      "description": "Document has no /StructTreeRoot (document-level structural precheck)"
+    },
+    {
+      "id": "STRUCT-MARKED",
+      "checkpoint": "01 Real content tagged (advisory)",
+      "advisory": true,
+      "severity": "advisory",
+      "fixMode": "deterministic",
+      "description": "MarkInfo /Marked is missing or false"
+    },
+    {
+      "id": "01-007",
+      "checkpoint": "01 Real content tagged",
+      "advisory": false,
+      "severity": "error",
+      "fixMode": "deterministic",
+      "description": "MarkInfo /Suspects is true"
+    },
+    {
+      "id": "06-001",
+      "checkpoint": "06 Metadata",
+      "advisory": false,
+      "severity": "error",
+      "fixMode": "deterministic",
+      "description": "Catalog has no XMP metadata stream"
+    },
+    {
+      "id": "06-002",
+      "checkpoint": "06 Metadata",
+      "advisory": false,
+      "severity": "error",
+      "fixMode": "deterministic",
+      "description": "XMP does not identify the file as PDF/UA-1"
+    },
+    {
+      "id": "06-003",
+      "checkpoint": "06 Metadata",
+      "advisory": false,
+      "severity": "error",
+      "fixMode": "deterministic",
+      "description": "XMP is missing dc:title"
+    },
+    {
+      "id": "07-001",
+      "checkpoint": "07 Dictionary",
+      "advisory": false,
+      "severity": "error",
+      "fixMode": "deterministic",
+      "description": "ViewerPreferences /DisplayDocTitle is missing"
+    },
+    {
+      "id": "07-002",
+      "checkpoint": "07 Dictionary",
+      "advisory": false,
+      "severity": "error",
+      "fixMode": "deterministic",
+      "description": "ViewerPreferences /DisplayDocTitle is false"
+    },
+    {
+      "id": "11-006",
+      "checkpoint": "11 Declared Natural Language",
+      "advisory": false,
+      "severity": "error",
+      "fixMode": "deterministic",
+      "description": "Document natural language /Lang is missing or empty"
+    },
+    {
+      "id": "26-001",
+      "checkpoint": "26 Security",
+      "advisory": false,
+      "severity": "error",
+      "fixMode": "skip",
+      "description": "File is encrypted and does not allow accessibility access"
+    },
+    {
+      "id": "14-002",
+      "checkpoint": "14 Headings",
+      "advisory": false,
+      "severity": "error",
+      "fixMode": "workbench",
+      "description": "First numbered heading is not H1"
+    },
+    {
+      "id": "14-003",
+      "checkpoint": "14 Headings",
+      "advisory": false,
+      "severity": "error",
+      "fixMode": "workbench",
+      "description": "Numbered heading skips a level"
+    },
+    {
+      "id": "14-006",
+      "checkpoint": "14 Headings",
+      "advisory": false,
+      "severity": "error",
+      "fixMode": "workbench",
+      "description": "Several unnumbered H headings under one structure parent"
+    },
+    {
+      "id": "14-007",
+      "checkpoint": "14 Headings",
+      "advisory": false,
+      "severity": "error",
+      "fixMode": "workbench",
+      "description": "Document mixes unnumbered H with numbered H1–H6"
+    },
+    {
+      "id": "13-004",
+      "checkpoint": "13 Graphics",
+      "advisory": false,
+      "severity": "error",
+      "fixMode": "workbench",
+      "description": "Figure has neither Alt nor ActualText"
+    },
+    {
+      "id": "15-003",
+      "checkpoint": "15 Tables",
+      "advisory": false,
+      "severity": "error",
+      "fixMode": "workbench",
+      "description": "TH cell has no Scope and the table has no Headers/ID association"
+    },
+    {
+      "id": "28-008",
+      "checkpoint": "28 Annotations",
+      "advisory": false,
+      "severity": "error",
+      "fixMode": "deterministic",
+      "description": "Page with annotations has no /Tabs entry"
+    },
+    {
+      "id": "28-009",
+      "checkpoint": "28 Annotations",
+      "advisory": false,
+      "severity": "error",
+      "fixMode": "deterministic",
+      "description": "Page with annotations has /Tabs other than /S"
+    },
+    {
+      "id": "TABS-ALL",
+      "checkpoint": "28 Annotations (advisory)",
+      "advisory": true,
+      "severity": "advisory",
+      "fixMode": "deterministic",
+      "description": "Page without annotations has no /Tabs /S"
+    },
+    {
+      "id": "28-011",
+      "checkpoint": "28 Annotations",
+      "advisory": false,
+      "severity": "error",
+      "fixMode": "manual",
+      "description": "Link annotation is not nested in a Link structure element"
+    },
+    {
+      "id": "28-012",
+      "checkpoint": "28 Annotations",
+      "advisory": false,
+      "severity": "error",
+      "fixMode": "workbench",
+      "description": "Link annotation has no /Contents alternative description"
+    }
+  ]
+}

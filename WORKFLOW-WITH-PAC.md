@@ -43,8 +43,8 @@ TagLint runs a PDF/UA and WCAG 2.1 preflight inside the browser tab — the file
 
 Its published coverage is deliberately narrow and stated in the same words everywhere:
 
-- **19 of the 87 machine-testable Matterhorn Protocol 1.1 failure conditions (21.8%)**, plus
-- **2 advisory checks**, which are reported but excluded from that fraction, plus
+- **18 of the 87 machine-testable Matterhorn Protocol 1.1 failure conditions (20.7%)**, plus
+- **3 advisory checks**, which are reported but excluded from that fraction, plus
 - **a 47-item manual review list** for the conditions that need human judgement.
 
 The protocol has 136 failure conditions across 31 checkpoints; the remaining ones are outside TagLint's automated scope and are listed rather than judged.
@@ -131,7 +131,7 @@ Browser behaviour is not identical everywhere: the engine and the checks are the
 
 - PAC's own feature set changes between releases; this page describes the properties that have been stable (free, Windows, per-check reporting with standard references, check-only) and does not claim to enumerate its full feature list.
 - No timing comparison between TagLint, PAC and veraPDF is published anywhere in this repository. They have not been measured on shared hardware or a shared corpus, so any statement about which is "faster" is `UNMEASURED`.
-- No claim is made about which tool finds more defects. Coverage is stated per tool: TagLint's is 19 of the 87 machine-testable failure conditions (21.8%), plus 2 advisory checks and a 47-item manual list.
+- No claim is made about which tool finds more defects. Coverage is stated per tool: TagLint's is 18 of the 87 machine-testable failure conditions (20.7%), plus 3 advisory checks and a 47-item manual list.
 
 Related: [MATTERHORN-COVERAGE.md](MATTERHORN-COVERAGE.md) · [FAQ.md](FAQ.md) · [BENCHMARK-METHODOLOGY.md](BENCHMARK-METHODOLOGY.md)
 
